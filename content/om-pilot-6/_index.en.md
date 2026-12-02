@@ -26,6 +26,14 @@ Relevant data are held in many different places: some in the specialist systems 
 
 As far as SAMT-BU has been able to establish, there are also no standardised information models or common architecture principles that make it easy to build a coherent service meeting this need. It is also uncertain whether there are easy-to-use APIs that could form the basis for retrieving relevant data.
 
+### From scattered sources to one combined overview
+
+![Today parents must search school administration systems (OAS), the municipal archive and Udir themselves. The desired situation is one combined overview over time, retrieved from the same sources, and a pupil mode for the pupil. Scope: the school sector, pupils under 18. To be clarified: legal issues, the voluntary sector and the vendor market. Benefit owner: the parents, nearest public owner is Digdir.](fra-spredte-kilder-til-samlet-oversikt-en.svg)
+
+Data such as national tests, assessments, final evaluations and grades are held in the school administration systems, in the municipal archive and at the Norwegian Directorate for Education and Training (Udir). The desired situation is one combined overview over time, with a pupil mode where pupils see their own information to the extent they are to have access.
+
+*The figure and text build on the presentation [Samt-BU and pilot 6 – concept and solution](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fsamt-x%2Fsamt-bu-files%2Fmain%2Fprojects%2Fsamt-bu%2Fsubproject%2Fpilot-6%2FSamt-BU-pilot6-konsept-og-losning.pptx&ui=en-US&rs=en-US) (in Norwegian, [download](https://github.com/samt-x/samt-bu-files/raw/main/projects/samt-bu/subproject/pilot-6/Samt-BU-pilot6-konsept-og-losning.pptx)).*
+
 ### Objective of the pilot
 
 In its first phase, the pilot will focus on mapping the current situation and the opportunities that exist, and on examining the architecture needed to build end-user solutions.
